@@ -48,7 +48,7 @@ export default function MobileSidebar({ onCategoryFilter, activeCategory }: Mobi
           <a
             key={link.name}
             href={link.href}
-            className="block px-3 py-2 text-[var(--studio-text)] hover:text-[var(--studio-terracotta)] hover:bg-white/50 rounded-md transition-colors"
+            className="block px-3 py-2 text-[var(--studio-text)] hover:text-[var(--studio-terracotta)] hover:bg-[var(--studio-terracotta)]/10 rounded-md transition-colors"
             onClick={() => setIsOpen(false)}
           >
             {link.name}
@@ -70,7 +70,7 @@ export default function MobileSidebar({ onCategoryFilter, activeCategory }: Mobi
               className={`block w-full text-left px-3 py-2 text-sm rounded-md transition-all duration-300 ${
                 activeCategory === (category === "All" ? null : category)
                   ? "bg-[var(--studio-terracotta)] text-white"
-                  : "text-[var(--studio-text-light)] hover:text-[var(--studio-terracotta)] hover:bg-white/50"
+                  : "text-[var(--studio-text-light)] hover:text-[var(--studio-terracotta)] hover:bg-[var(--studio-terracotta)]/10"
               }`}
             >
               {category}
@@ -85,7 +85,7 @@ export default function MobileSidebar({ onCategoryFilter, activeCategory }: Mobi
         <Input
           type="text"
           placeholder="Search projects..."
-          className="pl-10 bg-white border-gray-300 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+          className="pl-10 bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
         />
       </div>
 
@@ -154,7 +154,7 @@ export default function MobileSidebar({ onCategoryFilter, activeCategory }: Mobi
           <Button
             variant="ghost"
             size="sm"
-            className="fixed top-4 left-4 z-50 bg-white/90 backdrop-blur-sm border border-gray-200 text-[var(--studio-text)] hover:text-[var(--studio-terracotta)]"
+            className="fixed top-4 left-4 z-50 bg-[var(--studio-beige)]/90 backdrop-blur-sm border border-[var(--studio-terracotta)]/30 text-[var(--studio-text)] hover:text-[var(--studio-terracotta)]"
           >
             <Menu className="w-5 h-5" />
           </Button>

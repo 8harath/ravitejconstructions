@@ -156,7 +156,7 @@ export default function ProjectGrid({ activeCategory }: ProjectGridProps) {
                     </div>
                   )}
                 </div>
-                <div className="p-5 bg-white flex-grow flex flex-col justify-between min-h-0">
+                <div className="p-5 bg-[var(--studio-beige)] flex-grow flex flex-col justify-between min-h-0">
                   <div>
                     <h3 className="font-semibold text-[var(--studio-text)] mb-3 group-hover:text-[var(--studio-terracotta)] transition-colors text-lg">
                       {project.title}

@@ -51,7 +51,7 @@ export default function AboutPage() {
 
             {/* Values & Mission */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <Card className="bg-white border-[var(--studio-terracotta)]/20">
+              <Card className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/20">
                 <CardContent className="p-6 text-center space-y-4">
                   <div className="w-16 h-16 bg-[var(--studio-terracotta)] rounded-full flex items-center justify-center mx-auto">
                     <span className="text-2xl text-white font-bold">Q</span>
@@ -63,7 +63,7 @@ export default function AboutPage() {
                 </CardContent>
               </Card>
 
-              <Card className="bg-white border-[var(--studio-terracotta)]/20">
+              <Card className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/20">
                 <CardContent className="p-6 text-center space-y-4">
                   <div className="w-16 h-16 bg-[var(--studio-terracotta)] rounded-full flex items-center justify-center mx-auto">
                     <span className="text-2xl text-white font-bold">I</span>
@@ -75,7 +75,7 @@ export default function AboutPage() {
                 </CardContent>
               </Card>
 
-              <Card className="bg-white border-[var(--studio-terracotta)]/20">
+              <Card className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/20">
                 <CardContent className="p-6 text-center space-y-4">
                   <div className="w-16 h-16 bg-[var(--studio-terracotta)] rounded-full flex items-center justify-center mx-auto">
                     <span className="text-2xl text-white font-bold">T</span>

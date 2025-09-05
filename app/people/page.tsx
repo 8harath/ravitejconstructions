@@ -92,7 +92,7 @@ export default function PeoplePage() {
               <h2 className="text-3xl font-bold text-[var(--studio-text)] text-center">Core Team</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {teamMembers.map((member, index) => (
-                  <Card key={index} className="bg-white border-[var(--studio-terracotta)]/20 hover:shadow-lg transition-shadow">
+                  <Card key={index} className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/20 hover:shadow-lg transition-shadow">
                     <CardContent className="p-6 space-y-4">
                       <div className="text-center space-y-3">
                         <div className="w-20 h-20 bg-[var(--studio-terracotta)] rounded-full flex items-center justify-center mx-auto">

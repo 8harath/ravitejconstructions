@@ -116,7 +116,7 @@ export default function ContactForm() {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    className="bg-white border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+                    className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
                     placeholder="Your full name"
                   />
                 </div>
@@ -131,7 +131,7 @@ export default function ContactForm() {
                     required
                     value={formData.email}
                     onChange={handleChange}
-                    className="bg-white border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+                    className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
                     placeholder="your.email@example.com"
                   />
                 </div>
@@ -148,7 +148,7 @@ export default function ContactForm() {
                     type="tel"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="bg-white border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+                    className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
                     placeholder="+91 98765 43210"
                   />
                 </div>
@@ -163,7 +163,7 @@ export default function ContactForm() {
                     required
                     value={formData.subject}
                     onChange={handleChange}
-                    className="bg-white border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+                    className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
                     placeholder="Project inquiry"
                   />
                 </div>
@@ -180,7 +180,7 @@ export default function ContactForm() {
                   rows={6}
                   value={formData.message}
                   onChange={handleChange}
-                  className="bg-white border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
+                  className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/30 focus:border-[var(--studio-terracotta)] focus:ring-[var(--studio-terracotta)]"
                   placeholder="Tell us about your project requirements..."
                 />
               </div>
