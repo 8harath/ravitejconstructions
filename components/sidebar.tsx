@@ -32,7 +32,7 @@ export default function Sidebar({ onCategoryFilter, activeCategory }: SidebarPro
           <div className="w-full aspect-square bg-[var(--studio-terracotta)] rounded-lg flex items-center justify-center mb-8 cursor-pointer hover:bg-[var(--studio-terracotta)]/90 transition-colors">
             <div className="text-center text-white">
               <h1 className="text-4xl font-bold mb-2">RTC</h1>
-              <p className="text-sm opacity-90">RAVI TEJAS</p>
+              <p className="text-sm opacity-90">RAVI Tej</p>
               <p className="text-xs opacity-75">CONSTRUCTIONS</p>
             </div>
           </div>

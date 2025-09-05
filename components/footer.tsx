@@ -26,7 +26,7 @@ export default function Footer() {
             </a>
           </div>
           <p className="text-sm text-[var(--studio-text-light)] text-center">
-            © 2024 Ravi Tejas Constructions. All rights reserved.
+            © 2024 Ravi Tej Constructions. All rights reserved.
           </p>
         </div>
       </div>

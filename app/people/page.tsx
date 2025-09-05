@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 export default function PeoplePage() {
   const teamMembers = [
     {
-      name: "Ravi Tejas",
+      name: "Ravi Tej",
       position: "Founder & Managing Director",
       experience: "15+ Years",
       expertise: "Project Management, Construction Planning",

@@ -36,7 +36,7 @@ export default function MobileSidebar({ onCategoryFilter, activeCategory }: Mobi
         <div className="w-full aspect-square bg-[var(--studio-terracotta)] rounded-lg flex items-center justify-center mb-4 mx-auto max-w-32">
           <div className="text-center text-white">
             <h1 className="text-2xl font-bold mb-1">RTC</h1>
-            <p className="text-xs opacity-90">RAVI TEJAS</p>
+            <p className="text-xs opacity-90">RAVI Tej</p>
             <p className="text-xs opacity-75">CONSTRUCTIONS</p>
           </div>
         </div>

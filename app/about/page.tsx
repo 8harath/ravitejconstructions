@@ -14,7 +14,7 @@ export default function AboutPage() {
             {/* Hero Section */}
             <div className="text-center space-y-6">
               <h1 className="text-4xl lg:text-5xl font-bold text-[var(--studio-text)]">
-                About Ravi Tejas Constructions
+                About Ravi Tej Constructions
               </h1>
               <p className="text-xl text-[var(--studio-text-light)] max-w-3xl mx-auto leading-relaxed">
                 Building dreams into reality with innovative design, quality construction, and unwavering commitment to excellence.
@@ -27,7 +27,7 @@ export default function AboutPage() {
                 <h2 className="text-3xl font-bold text-[var(--studio-text)]">Our Story</h2>
                 <div className="space-y-4 text-[var(--studio-text-light)] leading-relaxed">
                   <p>
-                    Founded with a vision to transform the construction landscape in Bengaluru, Ravi Tejas Constructions 
+                    Founded with a vision to transform the construction landscape in Bengaluru, Ravi Tej Constructions 
                     has been at the forefront of delivering exceptional residential, commercial, and hospitality projects 
                     since our inception.
                   </p>
