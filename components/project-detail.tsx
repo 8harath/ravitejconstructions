@@ -51,67 +51,67 @@ export default function ProjectDetail({ project, previousProject, nextProject }:
         <div className="max-w-6xl mx-auto">
           {/* Title and Category */}
           <div className="mb-6 lg:mb-8">
-            <h1 className="text-2xl lg:text-4xl font-bold text-[var(--studio-text)] mb-2">{project.title}</h1>
-            <p className="text-base lg:text-lg text-[var(--studio-terracotta)] font-medium">{project.category}</p>
+            <h1 className="text-display text-[var(--studio-text)] mb-2">{project.title}</h1>
+            <p className="text-body text-[var(--studio-terracotta)] font-body font-medium">{project.category}</p>
           </div>
 
           {/* Project Details Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-8 lg:mb-12">
             <div className="space-y-6">
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Client</h3>
-                <p className="text-[var(--studio-text-light)]">{project.client}</p>
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Client</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.client}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Team</h3>
-                <p className="text-[var(--studio-text-light)]">{project.team}</p>
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Team</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.team}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Year</h3>
-                <p className="text-[var(--studio-text-light)]">{project.year}</p>
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Year</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.year}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
                   Location
                 </h3>
-                <p className="text-[var(--studio-text-light)]">{project.location}</p>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.location}</p>
               </div>
             </div>
             <div className="space-y-6">
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Area</h3>
-                <p className="text-[var(--studio-text-light)]">{project.area}</p>
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Area</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.area}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Cost</h3>
-                <p className="text-[var(--studio-text-light)]">{project.cost}</p>
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">Cost</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.cost}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
                   Consultants
                 </h3>
-                <p className="text-[var(--studio-text-light)]">{project.consultants}</p>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.consultants}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
+                <h3 className="text-caption font-body font-semibold text-[var(--studio-text)] uppercase tracking-wide mb-2">
                   Contractor
                 </h3>
-                <p className="text-[var(--studio-text-light)]">{project.contractor}</p>
+                <p className="text-caption text-[var(--studio-text-light)]">{project.contractor}</p>
               </div>
             </div>
           </div>
 
           {/* Description */}
           <div className="mb-8 lg:mb-12">
-            <h3 className="text-lg lg:text-xl font-semibold text-[var(--studio-text)] mb-4">Project Description</h3>
-            <p className="text-[var(--studio-text-light)] leading-relaxed text-base lg:text-lg">
+            <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-4">Project Description</h3>
+            <p className="text-body text-[var(--studio-text-light)] leading-relaxed">
               {project.description}
             </p>
           </div>
 
           {/* Gallery */}
           <div className="mb-8 lg:mb-12">
-            <h3 className="text-lg lg:text-xl font-semibold text-[var(--studio-text)] mb-6">Gallery</h3>
+            <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-6">Gallery</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
               {project.gallery.map((image, index) => (
                 <div key={index} className="aspect-[4/3] overflow-hidden rounded-lg">
@@ -136,8 +136,8 @@ export default function ProjectDetail({ project, previousProject, nextProject }:
                   >
                     <ChevronLeft className="w-4 h-4 mr-2" />
                     <div className="text-left">
-                      <div className="text-sm text-[var(--studio-text-light)]">Previous</div>
-                      <div className="font-medium">{previousProject.title}</div>
+                      <div className="text-caption text-[var(--studio-text-light)]">Previous</div>
+                      <div className="font-body font-medium">{previousProject.title}</div>
                     </div>
                   </Button>
                 </Link>
@@ -151,8 +151,8 @@ export default function ProjectDetail({ project, previousProject, nextProject }:
                     className="text-[var(--studio-text)] hover:text-[var(--studio-terracotta)] hover:bg-[var(--studio-terracotta)]/10 w-full lg:w-auto justify-start lg:justify-end"
                   >
                     <div className="text-left lg:text-right">
-                      <div className="text-sm text-[var(--studio-text-light)]">Next</div>
-                      <div className="font-medium">{nextProject.title}</div>
+                      <div className="text-caption text-[var(--studio-text-light)]">Next</div>
+                      <div className="font-body font-medium">{nextProject.title}</div>
                     </div>
                     <ChevronRight className="w-4 h-4 ml-2" />
                   </Button>

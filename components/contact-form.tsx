@@ -43,8 +43,8 @@ export default function ContactForm() {
         {/* Contact Information */}
         <div className="space-y-8">
           <div>
-            <h2 className="text-3xl font-bold text-[var(--studio-text)] mb-4">Get in Touch</h2>
-            <p className="text-[var(--studio-text-light)] leading-relaxed">
+            <h2 className="text-heading font-heading text-[var(--studio-text)] mb-4">Get in Touch</h2>
+            <p className="text-body text-[var(--studio-text-light)] leading-relaxed">
               Ready to start your next project? We'd love to hear from you. Get in touch with our team 
               to discuss your architectural and construction needs.
             </p>
@@ -56,8 +56,8 @@ export default function ContactForm() {
                 <MapPin className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h3 className="font-semibold text-[var(--studio-text)] mb-1">Address</h3>
-                <p className="text-[var(--studio-text-light)]">
+                <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-1">Address</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">
                   No. 32, Ground Floor, 3rd Cross<br />
                   United Streets, Narayan Nagar 3rd Block<br />
                   Dodkallsandra, Bengaluru 560062
@@ -70,8 +70,8 @@ export default function ContactForm() {
                 <Phone className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h3 className="font-semibold text-[var(--studio-text)] mb-1">Phone</h3>
-                <p className="text-[var(--studio-text-light)]">+91 10:30-5:30</p>
+                <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-1">Phone</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">+91 10:30-5:30</p>
               </div>
             </div>
 
@@ -80,8 +80,8 @@ export default function ContactForm() {
                 <Mail className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h3 className="font-semibold text-[var(--studio-text)] mb-1">Email</h3>
-                <p className="text-[var(--studio-text-light)]">ravitejconstructions@gmail.com</p>
+                <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-1">Email</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">ravitejconstructions@gmail.com</p>
               </div>
             </div>
 
@@ -90,8 +90,8 @@ export default function ContactForm() {
                 <Clock className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h3 className="font-semibold text-[var(--studio-text)] mb-1">Business Hours</h3>
-                <p className="text-[var(--studio-text-light)]">Mon - Sat: 10:30 - 17:30</p>
+                <h3 className="text-subheading font-heading text-[var(--studio-text)] mb-1">Business Hours</h3>
+                <p className="text-caption text-[var(--studio-text-light)]">Mon - Sat: 10:30 - 17:30</p>
               </div>
             </div>
           </div>
@@ -100,13 +100,13 @@ export default function ContactForm() {
         {/* Contact Form */}
         <Card className="bg-[var(--studio-beige)] border-[var(--studio-terracotta)]/20">
           <CardHeader>
-            <CardTitle className="text-[var(--studio-text)]">Send us a Message</CardTitle>
+            <CardTitle className="text-subheading font-heading text-[var(--studio-text)]">Send us a Message</CardTitle>
           </CardHeader>
           <CardContent>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-[var(--studio-text)] mb-2">
+                  <label htmlFor="name" className="block text-caption font-body font-medium text-[var(--studio-text)] mb-2">
                     Name *
                   </label>
                   <Input
@@ -121,7 +121,7 @@ export default function ContactForm() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-[var(--studio-text)] mb-2">
+                  <label htmlFor="email" className="block text-caption font-body font-medium text-[var(--studio-text)] mb-2">
                     Email *
                   </label>
                   <Input
@@ -139,7 +139,7 @@ export default function ContactForm() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-medium text-[var(--studio-text)] mb-2">
+                  <label htmlFor="phone" className="block text-caption font-body font-medium text-[var(--studio-text)] mb-2">
                     Phone
                   </label>
                   <Input
@@ -153,7 +153,7 @@ export default function ContactForm() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="subject" className="block text-sm font-medium text-[var(--studio-text)] mb-2">
+                  <label htmlFor="subject" className="block text-caption font-body font-medium text-[var(--studio-text)] mb-2">
                     Subject *
                   </label>
                   <Input
@@ -170,7 +170,7 @@ export default function ContactForm() {
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-[var(--studio-text)] mb-2">
+                <label htmlFor="message" className="block text-caption font-body font-medium text-[var(--studio-text)] mb-2">
                   Message *
                 </label>
                 <Textarea

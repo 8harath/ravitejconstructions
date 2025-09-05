@@ -150,24 +150,24 @@ export default function ProjectGrid({ activeCategory }: ProjectGridProps) {
                   {hoveredProject === project.id && (
                     <div className="absolute inset-0 bg-[var(--studio-terracotta)]/80 flex items-center justify-center p-4 transition-opacity duration-300">
                       <div className="text-center text-white">
-                        <h3 className="font-semibold text-lg mb-2">{project.title}</h3>
-                        <p className="text-sm opacity-90">{project.description}</p>
+                        <h3 className="font-heading font-medium text-base mb-2">{project.title}</h3>
+                        <p className="text-xs opacity-90 font-body">{project.description}</p>
                       </div>
                     </div>
                   )}
                 </div>
                 <div className="p-5 bg-[var(--studio-beige)] flex-grow flex flex-col justify-between min-h-0">
                   <div>
-                    <h3 className="font-semibold text-[var(--studio-text)] mb-3 group-hover:text-[var(--studio-terracotta)] transition-colors text-lg">
+                    <h3 className="font-heading font-medium text-[var(--studio-text)] mb-3 group-hover:text-[var(--studio-terracotta)] transition-colors text-base">
                       {project.title}
                     </h3>
-                    <div className="flex justify-between text-sm text-[var(--studio-text-light)] mb-2">
-                      <span className="bg-[var(--studio-terracotta)]/10 text-[var(--studio-terracotta)] px-2 py-1 rounded-full text-xs font-medium">
+                    <div className="flex justify-between text-xs font-body text-[var(--studio-text-light)] mb-2">
+                      <span className="bg-[var(--studio-terracotta)]/10 text-[var(--studio-terracotta)] px-2 py-1 rounded-full text-xs font-body font-medium">
                         {project.category}
                       </span>
-                      <span className="font-medium">{project.year}</span>
+                      <span className="font-body font-medium">{project.year}</span>
                     </div>
-                    <p className="text-sm text-[var(--studio-text-light)]">{project.location}</p>
+                    <p className="text-xs font-body text-[var(--studio-text-light)]">{project.location}</p>
                   </div>
                 </div>
               </CardContent>

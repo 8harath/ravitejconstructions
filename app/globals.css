@@ -81,8 +81,9 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -132,6 +133,36 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  /* Professional Typography Classes */
+  .font-heading {
+    font-family: var(--font-playfair);
+  }
+  
+  .font-body {
+    font-family: var(--font-inter);
+  }
+  
+  /* Refined text sizes */
+  .text-display {
+    @apply text-3xl lg:text-4xl font-heading font-semibold;
+  }
+  
+  .text-heading {
+    @apply text-xl lg:text-2xl font-heading font-medium;
+  }
+  
+  .text-subheading {
+    @apply text-lg lg:text-xl font-body font-medium;
+  }
+  
+  .text-body {
+    @apply text-sm lg:text-base font-body;
+  }
+  
+  .text-caption {
+    @apply text-xs lg:text-sm font-body;
   }
 }

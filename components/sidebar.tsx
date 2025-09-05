@@ -31,9 +31,9 @@ export default function Sidebar({ onCategoryFilter, activeCategory }: SidebarPro
         <Link href="/" className="block">
           <div className="w-full aspect-square bg-[var(--studio-terracotta)] rounded-lg flex items-center justify-center mb-8 cursor-pointer hover:bg-[var(--studio-terracotta)]/90 transition-colors">
             <div className="text-center text-white">
-              <h1 className="text-4xl font-bold mb-2">RTC</h1>
-              <p className="text-sm opacity-90">RAVI Tej</p>
-              <p className="text-xs opacity-75">CONSTRUCTIONS</p>
+              <h1 className="text-2xl font-heading font-semibold mb-1">RTC</h1>
+              <p className="text-xs opacity-90 font-body">RAVI Tej</p>
+              <p className="text-xs opacity-75 font-body">CONSTRUCTIONS</p>
             </div>
           </div>
         </Link>
@@ -53,13 +53,13 @@ export default function Sidebar({ onCategoryFilter, activeCategory }: SidebarPro
         <hr className="border-[var(--studio-terracotta)]/30" />
 
         <div>
-          <h3 className="text-sm font-semibold text-[var(--studio-text)] mb-3 uppercase tracking-wide">Projects</h3>
+          <h3 className="text-xs font-body font-semibold text-[var(--studio-text)] mb-3 uppercase tracking-wide">Projects</h3>
           <nav className="space-y-1">
             {projectCategories.map((category) => (
               <button
                 key={category}
                 onClick={() => handleCategoryClick(category)}
-                className={`block w-full text-left px-3 py-2 text-sm rounded-md transition-all duration-300 ${
+                className={`block w-full text-left px-3 py-2 text-xs font-body rounded-md transition-all duration-300 ${
                   activeCategory === (category === "All" ? null : category)
                     ? "bg-[var(--studio-terracotta)] text-white"
                     : "text-[var(--studio-text-light)] hover:text-[var(--studio-terracotta)] hover:bg-[var(--studio-terracotta)]/10"
@@ -89,7 +89,7 @@ export default function Sidebar({ onCategoryFilter, activeCategory }: SidebarPro
           </Button>
         </div>
 
-        <div className="space-y-4 text-sm">
+        <div className="space-y-4 text-xs font-body">
           <div className="flex items-start gap-3">
             <MapPin className="w-4 h-4 text-[var(--studio-terracotta)] mt-0.5 flex-shrink-0" />
             <div className="text-[var(--studio-text-light)]">
